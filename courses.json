@@ -1,0 +1,20 @@
+[
+  {
+    "course_name": "모바일프로그래밍",
+    "year": "2025",
+    "semester": "2",
+    "grade": "B+"
+  },
+  {
+    "course_name": "반도체소자2",
+    "year": "2025",
+    "semester": "2",
+    "grade": "A+"
+  },
+  {
+    "course_name": "데이터사이언스",
+    "year": "2025",
+    "semester": "2",
+    "grade": "C+"
+  }
+]
